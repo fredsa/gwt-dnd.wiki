@@ -26,7 +26,7 @@
 |:---------------|:----------------|
 | `src/`       | Library source code. |
 | `demo/`      | [Drag and drop demo](https://gwt-dnd.appspot.com/). |
-| `getting-started/`   | The sample application from the [GettingStarted wiki](https://github.com/fredsa/gwt-dnd/blob/wiki/GettingStarted.md). |
+| `getting-started/`   | The sample application from the [GettingStarted wiki](https://github.com/fredsa/gwt-dnd/wiki/GettingStarted). |
 | `test/`      | Skeleton launch configuration for quick testing. |
 | `build/`     | ant build output |
 | `war/`       | Web resources |

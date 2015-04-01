@@ -24,8 +24,8 @@ Please make sure your you GWT and gwt-dnd versions are compatible.
 | [GWT 1.4.62](http://www.gwtproject.org/versions.html) (1.4 Update 2) | [gwt-dnd-2.0.7.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-2.0.7.jar) | 2.x |
 | [GWT 1.4.61](http://www.gwtproject.org/versions.html) (1.4 Update) | [gwt-dnd-2.0.7.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-2.0.7.jar) | 2.x |
 | [GWT 1.4.60](http://www.gwtproject.org/versions.html) (1.4) | [gwt-dnd-2.0.7.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-2.0.7.jar) | 2.x |
-| [GWT 1.4.59](http://www.gwtproject.org/versions.html) (1.4 RC2) | [gwt-dragdrop-1.2.6.jar](https://gwt-dnd.storage.googleapis.com/gwt-dragdrop-1.2.6.jar) | [1.x API](https://github.com/fredsa/gwt-dnd/blob/wiki/GettingStartedWith1_x.md) |
-| [GWT 1.4.10](http://www.gwtproject.org/versions.html) (1.4 RC1) | [gwt-dragdrop-1.1.jar](https://gwt-dnd.storage.googleapis.com/[gwt-dragdrop-1.1.jar) | [1.x API](https://github.com/fredsa/gwt-dnd/blob/wiki/GettingStartedWith1_x.md) |
+| [GWT 1.4.59](http://www.gwtproject.org/versions.html) (1.4 RC2) | [gwt-dragdrop-1.2.6.jar](https://gwt-dnd.storage.googleapis.com/gwt-dragdrop-1.2.6.jar) | [1.x API](https://github.com/fredsa/gwt-dnd/wiki/GettingStartedWith1_x) |
+| [GWT 1.4.10](http://www.gwtproject.org/versions.html) (1.4 RC1) | [gwt-dragdrop-1.1.jar](https://gwt-dnd.storage.googleapis.com/[gwt-dragdrop-1.1.jar) | [1.x API](https://github.com/fredsa/gwt-dnd/wiki/GettingStartedWith1_x) |
 | [GWT 1.3.3](http://www.gwtproject.org/versions.html) | [gwt1.3.3-dragdrop-2007-11-02.jar](https://gwt-dnd.storage.googleapis.com/3-dragdrop-2007-11-02.jar) | 0.x API |
 
 
@@ -37,7 +37,7 @@ Try the [working demo](https://gwt-dnd.appspot.com/):
 
 # Adding gwt-dnd to an (Eclipse) GWT Project #
 
-  1. Download the latest [gwt-dnd-&lt;version&gt;.jar](https://github.com/fredsa/gwt-dnd/blob/wiki/Downloads.md) and place it in a convenient location.
+  1. Download the latest [gwt-dnd-&lt;version&gt;.jar](https://github.com/fredsa/gwt-dnd/wiki/Downloads) and place it in a convenient location.
     * Note for Maven users: Releases are also available in [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Ccom.allen-sauer.gwt.dnd) with groupId `com.allen-sauer.gwt.dnd` and artifact `gwt-dnd`.
   1. Create a GWT Eclipse project as instructed here: http://www.gwtproject.org/usingeclipse.html#creating
   1. Add the gwt-dnd jar to your project via one of these two methods:
@@ -49,7 +49,7 @@ Try the [working demo](https://gwt-dnd.appspot.com/):
     <inherits name='com.allen_sauer.gwt.dnd.gwt-dnd'/>
     ```
 
-  1. (Optional) if you want to play with the demo (examples), you'll need to grab those from the [demo directory](https://github.com/fredsa/gwt-dnd/tree/master/DragDrop/demo) as there is no jar file for the demos (i.e. the `com.allen_sauer.gwt.dnd.demo` package). See the [Using Source with Eclipse](https://github.com/fredsa/gwt-dnd/blob/wiki/UsingSourceWithEclipse.md) wiki for more details.
+  1. (Optional) if you want to play with the demo (examples), you'll need to grab those from the [demo directory](https://github.com/fredsa/gwt-dnd/tree/master/DragDrop/demo) as there is no jar file for the demos (i.e. the `com.allen_sauer.gwt.dnd.demo` package). See the [Using Source with Eclipse](https://github.com/fredsa/gwt-dnd/wiki/UsingSourceWithEclipse) wiki for more details.
 
 
 

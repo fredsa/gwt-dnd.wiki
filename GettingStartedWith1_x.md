@@ -4,22 +4,22 @@
 ### _Note:_ ###
 ### _This document remains only as a reference for the old (deprecated) 1.x API._ ###
 
-_Please refer to the the current [GettingStarted wiki](https://github.com/fredsa/gwt-dnd/blob/wiki/GettingStarted.md) if you are new to gwt-dnd_.
+_Please refer to the the current [GettingStarted wiki](https://github.com/fredsa/gwt-dnd/wiki/GettingStarted) if you are new to gwt-dnd_.
 
 
 ---
 
 # Version Compatibility Matrix #
 
-Please refer to the current [GettingStarted wiki](https://github.com/fredsa/gwt-dnd/blob/wiki/GettingStarted.md).
+Please refer to the current [GettingStarted wiki](https://github.com/fredsa/gwt-dnd/wiki/GettingStarted).
 
 # Important GWT Bugs/Issues #
 
-Please refer to the current [GettingStarted wiki](https://github.com/fredsa/gwt-dnd/blob/wiki/GettingStarted.md).
+Please refer to the current [GettingStarted wiki](https://github.com/fredsa/gwt-dnd/wiki/GettingStarted).
 
 # Adding the gwt-dnd Module to your Eclipse Project (1.x API) #
   1. If for some reason you are still using GWT 1.3.3, then please review the issues below as they may affect you. I recommend you upgrade to at least GWT 1.4.61.
-  1. Download the latest [gwt-dragdrop-&lt;version&gt;.jar](https://github.com/fredsa/gwt-dnd/blob/wiki/Downloads.md) and place it in a convenient location.
+  1. Download the latest [gwt-dragdrop-&lt;version&gt;.jar](https://github.com/fredsa/gwt-dnd/wiki/Downloads) and place it in a convenient location.
   1. (Optional) if you want to play with the demo (examples), you'll need to grab that from the [Subversion 1.x branch](https://github.com/fredsa/gwt-dnd/tree/DragDrop1x/demo) as there is no jar file for the demos (i.e. the `com.allen_sauer.gwt.dragdrop.demo` package).
   1. Create a GWT Eclipse project as instructed here: http://www.gwtproject.org/gettingstarted.html#NewEclipse
 
@@ -192,7 +192,7 @@ There's also the [library source code (1.x branch)](https://github.com/fredsa/gw
 
 ## Minor Issues to Consider for GWT 1.3.3 ##
 
-If you begin your drag operation and you find that the draggable widget jumps one or more pixels, you may be seeing the effects of the following GWT issues. Your choices are a) live it for now, or b) use the [gwt-dragdrop-patches-*.jar](https://github.com/fredsa/gwt-dnd/blob/wiki/Downloads.md) as part of your project until the bugs are fixed. Please note that this patch jar is specific to a particular release of GWT. Do not mix patch and release versions or you will have problems. The issues are:
+If you begin your drag operation and you find that the draggable widget jumps one or more pixels, you may be seeing the effects of the following GWT issues. Your choices are a) live it for now, or b) use the [gwt-dragdrop-patches-*.jar](https://github.com/fredsa/gwt-dnd/wiki/Downloads) as part of your project until the bugs are fixed. Please note that this patch jar is specific to a particular release of GWT. Do not mix patch and release versions or you will have problems. The issues are:
   * [GWT Issue 243](http://code.google.com/p/google-web-toolkit/issues/detail?id=243) FireFox doesn't fire ONMOUSEUP after a ONMOUSEDOWN when the pointer is outside the browser's window
   * [GWT Issue 286](http://code.google.com/p/google-web-toolkit/issues/detail?id=286) `onMouseMove()` coordinates account for parent `ScrollPanel`(s) but not a scrolled client area
   * [GWT Issue 601](http://code.google.com/p/google-web-toolkit/issues/detail?id=601) Different mouse event coordinates Firefox/IE due to sender having borders
@@ -206,7 +206,7 @@ If you begin your drag operation and you find that the draggable widget jumps on
   * [GWT Issue 871](http://code.google.com/p/google-web-toolkit/issues/detail?id=871) IE getAbsoluteLeft/Top() wrong when BODY has borders
 
 ## Major Issues to Consider for GWT 1.3.3 (Mac/Safari) ##
-  * [GWT Issue 724](http://code.google.com/p/google-web-toolkit/issues/detail?id=724) Safari getAbsoluteLeft() / getAbsoluteTop() return NaN for detached or hidden elements, which causes [issue #1](https://github.com/fredsa/gwt-dnd/issues/1) Drag and Drop does not work on Safari. Use the [gwt-dragdrop-patches-*.jar](https://github.com/fredsa/gwt-dnd/blob/wiki/Downloads.md) for an patched version of `DOMImplSafari`.
+  * [GWT Issue 724](http://code.google.com/p/google-web-toolkit/issues/detail?id=724) Safari getAbsoluteLeft() / getAbsoluteTop() return NaN for detached or hidden elements, which causes [issue #1](https://github.com/fredsa/gwt-dnd/issues/1) Drag and Drop does not work on Safari. Use the [gwt-dragdrop-patches-*.jar](https://github.com/fredsa/gwt-dnd/wiki/Downloads) for an patched version of `DOMImplSafari`.
 
 
 

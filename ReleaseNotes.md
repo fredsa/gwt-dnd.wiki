@@ -368,7 +368,7 @@
   * **API Considerations**
     * If you are starting a new project, please use the latest gwt-dnd 2.x APIs so that you benefit from all the latest features and fixes.
     * If you have an existing project using gwt-dnd 1.x, you may wish to remain on gwt-dnd 1.x until you have a pressing need to migrate to gwt-dnd 2.x, such as the requirement to be able to drag multiple widgets at once.
-    * If you plan on migrating from 1.x to 2.x, please see the [APIMigrationGuide\_v1\_to\_v2](https://github.com/fredsa/gwt-dnd/blob/wiki/APIMigrationGuide_v1_to_v2.md) wiki for details.
+    * If you plan on migrating from 1.x to 2.x, please see the [APIMigrationGuide\_v1\_to\_v2](https://github.com/fredsa/gwt-dnd/wiki/APIMigrationGuide_v1_to_v2) wiki for details.
 
   * **Bug Fixes**
     * As a workaround for a [bug that causes IE6 to crash](http://groups.google.com/group/gwt-dnd/browse_thread/thread/9efbb5494871e35b), mouse events are internally tracked on a separate capturing widget, rather than on the panel being dragged.
