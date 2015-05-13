@@ -4,6 +4,7 @@ Build artifacts are now made available from:
 
   1. [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Callen-sauer.gwt) for `mvn` users
   1. [Google Cloud Storage](https://gwt-dnd.storage.googleapis.com/) for everyone else
+    * [gwt-dnd-3.3.4.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.4.jar) / [gwt-dnd-3.3.4-javadoc.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.4-javadoc.jar) / [gwt-dnd-3.3.4-sources.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.4-sources.jar)
     * [gwt-dnd-3.3.3.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.3.jar) / [gwt-dnd-3.3.3-javadoc.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.3-javadoc.jar) / [gwt-dnd-3.3.3-sources.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.3-sources.jar)
     * [gwt-dnd-3.3.2.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.2.jar) / [gwt-dnd-3.3.2-javadoc.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.2-javadoc.jar) / [gwt-dnd-3.3.2-sources.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.2-sources.jar)
     * [gwt-dnd-3.3.1.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.1.jar) / [gwt-dnd-3.3.1-javadoc.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.1-javadoc.jar) / [gwt-dnd-3.3.1-sources.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.1-sources.jar)
