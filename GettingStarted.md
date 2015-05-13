@@ -4,7 +4,7 @@ Please make sure your you GWT and gwt-dnd versions are compatible.
 
 | **If you are using GWT version...** | **Then use gwt-dnd version...** | **Which uses gwt-dnd API version...** |
 |:------------------------------------|:--------------------------------|:--------------------------------------|
-| [GWT 2.6.1](http://www.gwtproject.org/versions.html) or newer | [gwt-dnd-3.3.3.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.4.jar) | 2.x |
+| [GWT 2.6.1](http://www.gwtproject.org/versions.html) or newer | [gwt-dnd-3.3.4.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.4.jar) | 2.x |
 | [GWT 2.6.0](http://www.gwtproject.org/versions.html) | [gwt-dnd-3.3.0.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.3.0.jar) | 2.x |
 | [GWT 2.5.1](http://www.gwtproject.org/versions.html) | [gwt-dnd-3.2.3.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.2.3.jar) | 2.x |
 | [GWT 2.5.0](http://www.gwtproject.org/versions.html) | [gwt-dnd-3.2.2.jar](https://gwt-dnd.storage.googleapis.com/gwt-dnd-3.2.2.jar) | 2.x |
