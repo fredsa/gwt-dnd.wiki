@@ -1,8 +1,12 @@
-
----
-
 # What's brewing in gwt-dnd `trunk` #
   * Stay tuned. More to come.
+
+# What's new in `gwt-dnd-3.3.4.jar` (requires GWT 2.6.1 or newer) #
+  * **Changes in this release**
+    * Add `gwt-dnd.gss`, the gss version of `gwt-dnd.css`. Thanks Daniel Kurka!
+
+
+---
 
 # What's new in `gwt-dnd-3.3.3.jar` (requires GWT 2.6.1 or newer) #
   * **Changes in this release**
