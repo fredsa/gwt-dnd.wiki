@@ -78,6 +78,13 @@ Try the [working demo](https://gwt-dnd.appspot.com/):
         dragController.makeDraggable(...);
         ```
 
+  1. Depending on your use case, try using
+
+        ```Java
+        dragController.setBehaviorCancelDocumentSelections(...);        
+        dragController.setBehaviorScrollIntoView(...);
+        ```
+
 
 
 # A simple example (Your first drag-n-drop project) #
