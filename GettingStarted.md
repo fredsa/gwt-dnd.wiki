@@ -80,10 +80,10 @@ Try the [working demo](https://gwt-dnd.appspot.com/):
 
   1. Depending on your use case, try using
 
-        ```Java
-        dragController.setBehaviorCancelDocumentSelections(...);        
-        dragController.setBehaviorScrollIntoView(...);
-        ```
+    ```Java
+    dragController.setBehaviorCancelDocumentSelections(...);        
+    dragController.setBehaviorScrollIntoView(...);
+    ```
 
 
 
